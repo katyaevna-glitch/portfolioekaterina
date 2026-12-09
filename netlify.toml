@@ -1,6 +1,0 @@
-[build]
-  command = "sed -i '/output: \"standalone\"/d' next.config.ts 2>/dev/null; npm run build"
-  publish = ".next"
-
-[build.environment]
-  NODE_VERSION = "22"
